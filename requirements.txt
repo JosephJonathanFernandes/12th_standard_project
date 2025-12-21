@@ -1,0 +1,6 @@
+# requirements.txt
+# Add your project dependencies here
+pytest
+black
+flake8
+isort
